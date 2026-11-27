@@ -1,2 +1,9 @@
 /src-tauri/target/
 /src-tauri/gen/
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.key
+keystore.properties
+signing-export/

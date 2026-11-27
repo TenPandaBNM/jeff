@@ -25,6 +25,12 @@
   },
   "bundle": {
     "active": true,
+    "windows": {
+      "certificateThumbprint": null,
+      "digestAlgorithm": "sha256",
+      "timestampUrl": "http://timestamp.digicert.com",
+      "tsp": true
+    },
     "targets": [
       "nsis",
       "msi"
