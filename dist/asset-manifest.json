@@ -1,0 +1,233 @@
+{
+  "source": "Thora_Website_1.0.7 Cloudflare package",
+  "entryPoint": "index.html",
+  "assets": [
+    {
+      "key": "lineup",
+      "mime": "png",
+      "path": "assets/images/lineup.png",
+      "bytes": 1651025,
+      "sha256": "56a8176032061fd77bc52a225ceeaa3847534e52ccfccee859639982d0e3748c"
+    },
+    {
+      "key": "mal_ref02",
+      "mime": "jpeg",
+      "path": "assets/images/mal_ref02.jpg",
+      "bytes": 91094,
+      "sha256": "4f52c6fea8b0ac371d6dfda4daf5d40cdbf7affa82b8872c139ad2ed8864051a"
+    },
+    {
+      "key": "rec_hero",
+      "mime": "jpeg",
+      "path": "assets/images/rec_hero.jpg",
+      "bytes": 276673,
+      "sha256": "57d9c20d602aa4519632d6954779bc6f0a08cd04a5ddc56e33a1ffe784046d4f"
+    },
+    {
+      "key": "rec_home",
+      "mime": "jpeg",
+      "path": "assets/images/rec_home.jpg",
+      "bytes": 312774,
+      "sha256": "f44cac84787adec63ae0f85310091757571aa5c4ec628a4bebb713142ae09b46"
+    },
+    {
+      "key": "rec_training",
+      "mime": "jpeg",
+      "path": "assets/images/rec_training.jpg",
+      "bytes": 259870,
+      "sha256": "704f78d96f899e47d507b74758253a8dd24f9eabac5816a2b6fc1a39237be382"
+    },
+    {
+      "key": "rec_swim",
+      "mime": "jpeg",
+      "path": "assets/images/rec_swim.jpg",
+      "bytes": 296298,
+      "sha256": "90027d9629d47aecf88f6c2986f6282d8917d93bddf899e28b580f17078bde34"
+    },
+    {
+      "key": "rec_sleep",
+      "mime": "jpeg",
+      "path": "assets/images/rec_sleep.jpg",
+      "bytes": 242892,
+      "sha256": "2298a9866c80190e5d82227638f70d863dfca50cf2446dde9b819112a13246f9"
+    },
+    {
+      "key": "rec_gatherings",
+      "mime": "jpeg",
+      "path": "assets/images/rec_gatherings.jpg",
+      "bytes": 247450,
+      "sha256": "2317c0e395dc17c8e9a9fa10b423261775d88fa3180368fc7aeac33c6afcaa8e"
+    },
+    {
+      "key": "rec_nobility",
+      "mime": "jpeg",
+      "path": "assets/images/rec_nobility.jpg",
+      "bytes": 268580,
+      "sha256": "a9fcfb28fcabee96f8be890cac4867d517aee44b9264aca82cfa1c1f9d8e7fa2"
+    },
+    {
+      "key": "two_hero",
+      "mime": "jpeg",
+      "path": "assets/images/two_hero.jpg",
+      "bytes": 293159,
+      "sha256": "218d8e36aef59f278ea8ec29b5e60120ec04d188b7ea5b478cd97d2049f8f731"
+    },
+    {
+      "key": "two_home",
+      "mime": "png",
+      "path": "assets/images/two_home.png",
+      "bytes": 1110840,
+      "sha256": "8a4d637a4128e39e6f5f0c07c73786bf5a7c6f9312ef82bb08db904d42134788"
+    },
+    {
+      "key": "two_training",
+      "mime": "png",
+      "path": "assets/images/two_training.png",
+      "bytes": 1018585,
+      "sha256": "0770b9a886ef8178236f876d93eaa393fdf5c21dbaa7f222d29c9ab832cd9712"
+    },
+    {
+      "key": "two_swim",
+      "mime": "png",
+      "path": "assets/images/two_swim.png",
+      "bytes": 1152044,
+      "sha256": "e93544b57cef01fe4afa60819ed53078a9fda3fe59e102f81f23116e0a345f03"
+    },
+    {
+      "key": "two_sleep",
+      "mime": "png",
+      "path": "assets/images/two_sleep.png",
+      "bytes": 980308,
+      "sha256": "86af7e21ba4741a4031f08f933a17a1608ae356bef0efd6a4212267503a4373f"
+    },
+    {
+      "key": "two_gatherings",
+      "mime": "png",
+      "path": "assets/images/two_gatherings.png",
+      "bytes": 1153087,
+      "sha256": "655dbd69c134af60db27289889a7facb8598a8239ff068c24b96fb1921e9264a"
+    },
+    {
+      "key": "two_nobility",
+      "mime": "png",
+      "path": "assets/images/two_nobility.png",
+      "bytes": 1100234,
+      "sha256": "12952fce9c77cc1680449bb581ba9a2b525eca16672a091d977142e030a1ca0a"
+    },
+    {
+      "key": "five_hero",
+      "mime": "png",
+      "path": "assets/images/five_hero.png",
+      "bytes": 1023639,
+      "sha256": "de4bc6cd86afd4b04a3fda2c921d847a422033796461362be12eacc89f0eecd0"
+    },
+    {
+      "key": "five_home",
+      "mime": "png",
+      "path": "assets/images/five_home.png",
+      "bytes": 1186802,
+      "sha256": "6280d87dd243bee508deb139908c8a83a0d2de82d2de052d7522ab596d8af06c"
+    },
+    {
+      "key": "five_training",
+      "mime": "png",
+      "path": "assets/images/five_training.png",
+      "bytes": 1081501,
+      "sha256": "6fceb4212100763b8745b751ccc0f0620cf3669b7eb0847359df78642fb40844"
+    },
+    {
+      "key": "five_swim",
+      "mime": "png",
+      "path": "assets/images/five_swim.png",
+      "bytes": 1199995,
+      "sha256": "e52179388cf9f6910493e2b6ad67c4433ca65904f396c0c17353c5ac241035ac"
+    },
+    {
+      "key": "five_sleep",
+      "mime": "png",
+      "path": "assets/images/five_sleep.png",
+      "bytes": 1074228,
+      "sha256": "3e6ed50439df0b9f9e68075c1afe33efd8a543b4b441376c16cde939fa32b6a9"
+    },
+    {
+      "key": "five_gatherings",
+      "mime": "png",
+      "path": "assets/images/five_gatherings.png",
+      "bytes": 1086446,
+      "sha256": "8c9adf7afe0ce15048d9dafe56c3c73e1e36c4a9ba989f3c8e49ea6c83a63ce7"
+    },
+    {
+      "key": "five_nobility",
+      "mime": "png",
+      "path": "assets/images/five_nobility.png",
+      "bytes": 1165509,
+      "sha256": "e60e2d4065421c5c3df126c6141aac88cb0d9d577595a460e5b009a133deb8f4"
+    },
+    {
+      "key": "rec_waist",
+      "mime": "jpeg",
+      "path": "assets/images/rec_waist.jpg",
+      "bytes": 187652,
+      "sha256": "83eb08e1bdf566fd5d2dcf143e14faf1a75801519b83cf6c8fd0bc68128138fb"
+    },
+    {
+      "key": "two_waist",
+      "mime": "jpeg",
+      "path": "assets/images/two_waist.jpg",
+      "bytes": 199037,
+      "sha256": "a92d22fed5474747849e4b5eaca81d7f517931683434a57bb883dcca40749c0f"
+    },
+    {
+      "key": "y2_vs_y5",
+      "mime": "png",
+      "path": "assets/images/y2_vs_y5.png",
+      "bytes": 2895485,
+      "sha256": "074fc4500e65e7dc9e4bf8de3756d4f332acc6e004d37bd54e7b0e5db9bb238e"
+    },
+    {
+      "key": "logo_gemini",
+      "mime": "svg+xml",
+      "path": "assets/images/logo_gemini.svg",
+      "bytes": 8712,
+      "sha256": "cda2df6631d5fa227de3fa04ed78cf354f910ba92a9f086e7455655c10ad9d09"
+    },
+    {
+      "key": "logo_copilot",
+      "mime": "svg+xml",
+      "path": "assets/images/logo_copilot.svg",
+      "bytes": 2812,
+      "sha256": "c7525bb43370b940c67805321b91fe00c83cb5330e0baf83f766e491a555a9b7"
+    },
+    {
+      "key": "logo_grokbot",
+      "mime": "png",
+      "path": "assets/images/logo_grokbot.png",
+      "bytes": 19548,
+      "sha256": "12b4b1e90eeca19352d9b6f8f582282ce6284857e97f45f60f8d56e3e63d75c6"
+    },
+    {
+      "key": "logo_tenpandabnm",
+      "mime": "png",
+      "path": "assets/images/logo_tenpandabnm.png",
+      "bytes": 34500,
+      "sha256": "3a0e096944f75b797f6c721bc25f6d7d8f3a31c9a0fe02645e99fd60ef79995e"
+    }
+  ],
+  "pdfs": [
+    {
+      "path": "assets/documents/Daily Exercise Routine - Thora Cattenis (4 Stages).pdf",
+      "bytes": 176168,
+      "sha256": "5e47726724044e8c27622495d578628de72fc3a511bd989f23c0e0465efa183c"
+    },
+    {
+      "path": "assets/documents/Daily Diet & Beverage Plan - Thora Cattenis (4 Stages).pdf",
+      "bytes": 336953,
+      "sha256": "ad2ae4274076b89b43ad6b5a2431283203e8353f33e91edd7bd318cc2a193094"
+    }
+  ],
+  "version": "1.0.7",
+  "favicon": {
+    "png": "favicon.png",
+    "ico": "favicon.ico"
+  }
+}

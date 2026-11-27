@@ -1,0 +1,11 @@
+{
+  "identifier": "default",
+  "description": "Default desktop and mobile permissions for Thora Dossier",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "opener:default"
+  ]
+}
